@@ -2,6 +2,9 @@
 
 # ✨ Vibe Matcher - AI Fashion Recommendation System
 
+## find ipynb file
+[Open the Evaluation Notebook](./evaluation.ipynb)
+
 ## 🎯 Project Overview
 
 Vibe Matcher is an AI-powered fashion recommendation system that uses natural language processing and semantic similarity to match user "vibes" (style descriptions) with fashion products. Users simply describe their desired aesthetic, and the system returns the top matching products ranked by relevance.
@@ -41,8 +44,8 @@ vibe-matcher/
 
 1. **Clone the repository** (or download files)
 ```bash
-git clone <your-repo-url>
-cd vibe-matcher
+git clone https://github.com/sriharinmn/nexora
+cd nexora
 ```
 
 2. **Install dependencies**
@@ -238,26 +241,8 @@ assert matches[0][1] > 0.7, "Top match below quality threshold"
 3. **Vector DB Migration**: Move to Pinecone for production-scale performance
 4. **Monitoring**: Add Prometheus metrics for latency, cache hits, error rates
 
-## 🤝 Contributing
 
-Contributions welcome! Areas for contribution:
-- Additional embedding models comparison
-- UI/UX improvements
-- Performance optimizations
-- Test coverage expansion
-- Documentation enhancements
 
-## 📄 License
 
-MIT License - feel free to use for learning and commercial projects
-
-## 📧 Contact
-
-For questions about this implementation or AI at Nexora:
-- **GitHub**: [Your GitHub]
-- **Email**: [Your Email]
-- **LinkedIn**: [Your LinkedIn]
 
 ---
-
-**Built with ❤️ using Sentence Transformers, Streamlit, and scikit-learn**
