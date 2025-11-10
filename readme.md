@@ -5,6 +5,11 @@
 ## find ipynb file
 [Open the Evaluation Notebook](./evaluation.ipynb)
 
+
+
+![Landing Page](./landing-page.png)
+
+
 ## 🎯 Project Overview
 
 Vibe Matcher is an AI-powered fashion recommendation system that uses natural language processing and semantic similarity to match user "vibes" (style descriptions) with fashion products. Users simply describe their desired aesthetic, and the system returns the top matching products ranked by relevance.
