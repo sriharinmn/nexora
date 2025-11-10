@@ -2,11 +2,11 @@
 
 # ✨ Vibe Matcher - AI Fashion Recommendation System
 
-## find ipynb file
+## Find ipynb file
 [Open the Evaluation Notebook](./evaluation.ipynb)
 
 
-
+## Landing page
 ![Landing Page](./landing-page.png)
 
 
