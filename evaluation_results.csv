@@ -1,0 +1,31 @@
+query,rank,product,score,category
+energetic urban chic,1,Urban Streetwear Bomber,0.542812168598175,Outerwear
+energetic urban chic,2,Tech Urban Parka,0.4469166696071625,Outerwear
+energetic urban chic,3,Power Blazer,0.3143662214279175,Outerwear
+energetic urban chic,4,Sporty Athleisure Set,0.24326863884925842,Activewear
+energetic urban chic,5,Bohemian Maxi Dress,0.22036054730415344,Dresses
+cozy weekend comfort,1,Cozy Oversized Sweater,0.4390680491924286,Knitwear
+cozy weekend comfort,2,Zen Loungewear Set,0.35664141178131104,Loungewear
+cozy weekend comfort,3,Glamorous Sequin Top,0.3224487900733948,Tops
+cozy weekend comfort,4,Bohemian Maxi Dress,0.3140478730201721,Dresses
+cozy weekend comfort,5,Romantic Lace Midi Dress,0.30630090832710266,Dresses
+romantic evening elegance,1,Glamorous Sequin Top,0.4780372977256775,Tops
+romantic evening elegance,2,Romantic Lace Midi Dress,0.470440149307251,Dresses
+romantic evening elegance,3,Bohemian Maxi Dress,0.41159117221832275,Dresses
+romantic evening elegance,4,Sunset Beach Kaftan,0.3683895468711853,Dresses
+romantic evening elegance,5,Minimalist Silk Blouse,0.32608744502067566,Tops
+bold rebellious style,1,Edgy Leather Moto Jacket,0.4004695415496826,Outerwear
+bold rebellious style,2,Urban Streetwear Bomber,0.3391092121601105,Outerwear
+bold rebellious style,3,Minimalist Silk Blouse,0.3124685287475586,Tops
+bold rebellious style,4,Power Blazer,0.309222936630249,Outerwear
+bold rebellious style,5,Artsy Print Kimono,0.30673182010650635,Outerwear
+minimal professional look,1,Minimalist Silk Blouse,0.5069024562835693,Tops
+minimal professional look,2,Glamorous Sequin Top,0.3209906220436096,Tops
+minimal professional look,3,Power Blazer,0.28301990032196045,Outerwear
+minimal professional look,4,Sporty Athleisure Set,0.28088998794555664,Activewear
+minimal professional look,5,Edgy Leather Moto Jacket,0.23666100203990936,Outerwear
+beachy vacation mode,1,Sunset Beach Kaftan,0.37514376640319824,Dresses
+beachy vacation mode,2,Sporty Athleisure Set,0.27050626277923584,Activewear
+beachy vacation mode,3,Tech Urban Parka,0.23869971930980682,Outerwear
+beachy vacation mode,4,Edgy Leather Moto Jacket,0.19868072867393494,Outerwear
+beachy vacation mode,5,Bohemian Maxi Dress,0.1801602840423584,Dresses

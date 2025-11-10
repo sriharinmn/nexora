@@ -1,0 +1,15 @@
+# requirements.txt
+
+streamlit
+pandas
+numpy
+sentence-transformers
+scikit-learn
+plotly
+python-dotenv
+torch
+transformers
+
+# for ipynb
+matplotlib
+seaborn

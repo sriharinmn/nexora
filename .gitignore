@@ -1,0 +1,49 @@
+# =============================
+# Python / Streamlit Project
+# =============================
+
+# Virtual environment
+venv/
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+
+# Build / Dist artifacts
+dist/
+build/
+
+# PyInstaller
+*.spec
+
+# Local data that should not be tracked
+*.sqlite
+*.db
+
+# Environment configs
+*.egg-info/
+.eggs/
+
+# User-specific configs
+*.idea/
+

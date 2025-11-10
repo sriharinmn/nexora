@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Bohemian Maxi Dress",
+    "description": "Flowy, earthy-toned maxi dress with intricate embroidery and loose silhouette. Perfect for festival vibes, outdoor concerts, and free-spirited adventures. Features natural fabrics and relaxed fit.",
+    "price": 7650,
+    "category": "Dresses",
+    "vibes": ["boho", "relaxed", "earthy", "festival"]
+  },
+  {
+    "id": 2,
+    "name": "Urban Streetwear Bomber",
+    "description": "Sleek black bomber jacket with bold graphic prints and metallic accents. Energetic urban style meets contemporary street fashion. Perfect for city nights and making a statement.",
+    "price": 11050,
+    "category": "Outerwear",
+    "vibes": ["urban", "edgy", "streetwear", "energetic"]
+  },
+  {
+    "id": 3,
+    "name": "Cozy Oversized Sweater",
+    "description": "Soft cashmere-blend oversized sweater in warm neutral tones. Ultimate comfort meets effortless elegance. Perfect for cozy coffee dates, relaxed weekends, and staying warm in style.",
+    "price": 6800,
+    "category": "Knitwear",
+    "vibes": ["cozy", "comfortable", "relaxed", "warm"]
+  },
+  {
+    "id": 4,
+    "name": "Minimalist Silk Blouse",
+    "description": "Clean-lined silk blouse in crisp white with subtle draping. Sophisticated minimalist design for the modern professional. Timeless elegance and understated luxury.",
+    "price": 8100,
+    "category": "Tops",
+    "vibes": ["minimalist", "elegant", "professional", "sophisticated"]
+  },
+  {
+    "id": 5,
+    "name": "Vintage Denim Jacket",
+    "description": "Classic distressed denim jacket with retro wash and authentic vintage details. Timeless casual cool with a nostalgic edge. Perfect for layering and everyday adventures.",
+    "price": 5950,
+    "category": "Outerwear",
+    "vibes": ["vintage", "casual", "retro", "classic"]
+  },
+  {
+    "id": 6,
+    "name": "Sporty Athleisure Set",
+    "description": "High-performance matching set with moisture-wicking fabric and sleek design. Active lifestyle meets fashion-forward thinking. Perfect for workouts, running errands, or casual meetups.",
+    "price": 7200,
+    "category": "Activewear",
+    "vibes": ["sporty", "active", "modern", "functional"]
+  },
+  {
+    "id": 7,
+    "name": "Romantic Lace Midi Dress",
+    "description": "Delicate lace midi dress in soft blush tones with feminine details and flowing fabric. Dreamy romantic aesthetic perfect for special occasions, garden parties, and date nights.",
+    "price": 10200,
+    "category": "Dresses",
+    "vibes": ["romantic", "feminine", "elegant", "dreamy"]
+  },
+  {
+    "id": 8,
+    "name": "Edgy Leather Moto Jacket",
+    "description": "Genuine leather moto jacket with asymmetric zip, silver hardware, and structured shoulders. Bold rebellious style with rock-and-roll attitude. Statement piece for fearless fashion.",
+    "price": 21250,
+    "category": "Outerwear",
+    "vibes": ["edgy", "bold", "rebellious", "rock"]
+  },
+  {
+    "id": 9,
+    "name": "Preppy Polo Sweater",
+    "description": "Classic polo-style sweater in heritage colors with traditional ribbed details. Timeless preppy aesthetic with collegiate charm. Perfect for smart-casual occasions and weekend brunches.",
+    "price": 6400,
+    "category": "Knitwear",
+    "vibes": ["preppy", "classic", "collegiate", "traditional"]
+  },
+  {
+    "id": 10,
+    "name": "Glamorous Sequin Top",
+    "description": "Dazzling sequin embellished top with shimmering finish and form-fitting silhouette. Party-ready glamour for nights out, celebrations, and making an entrance.",
+    "price": 8500,
+    "category": "Tops",
+    "vibes": ["glamorous", "party", "sparkly", "bold"]
+  },
+  {
+    "id": 11,
+    "name": "Zen Loungewear Set",
+    "description": "Ultra-soft bamboo fabric loungewear set in calming sage green. Peaceful comfort with mindful design. Perfect for meditation, yoga, relaxing at home, and self-care rituals.",
+    "price": 5500,
+    "category": "Loungewear",
+    "vibes": ["zen", "peaceful", "comfortable", "mindful"]
+  },
+  {
+    "id": 12,
+    "name": "Tech Urban Parka",
+    "description": "Water-resistant technical parka with sleek urban design and smart features. Modern functionality meets city sophistication. Perfect for urban commuters and rainy day style.",
+    "price": 16150,
+    "category": "Outerwear",
+    "vibes": ["urban", "functional", "modern", "sophisticated"]
+  },
+  {
+    "id": 13,
+    "name": "Artsy Print Kimono",
+    "description": "Flowing kimono with bold artistic prints and vibrant colors. Creative expression through fashion with bohemian flair. Perfect for layering and adding artistic touches to any outfit.",
+    "price": 6800,
+    "category": "Outerwear",
+    "vibes": ["artsy", "creative", "boho", "vibrant"]
+  },
+  {
+    "id": 14,
+    "name": "Power Blazer",
+    "description": "Structured tailored blazer in sharp lines with strong shoulders and impeccable fit. Confidence and authority in professional elegance. Perfect for boardrooms and important meetings.",
+    "price": 13600,
+    "category": "Outerwear",
+    "vibes": ["professional", "powerful", "sophisticated", "structured"]
+  },
+  {
+    "id": 15,
+    "name": "Sunset Beach Kaftan",
+    "description": "Lightweight flowing kaftan in warm sunset colors with tropical-inspired prints. Carefree vacation style with breezy comfort. Perfect for beach days, resort wear, and summer adventures.",
+    "price": 4700,
+    "category": "Dresses",
+    "vibes": ["beachy", "carefree", "tropical", "vacation"]
+  }
+]
